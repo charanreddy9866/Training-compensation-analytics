@@ -1,0 +1,67 @@
+{
+  "reconciliation": {
+    "raw_lms_records": 27190,
+    "removed": 52,
+    "clean_lms_records": 27138
+  },
+  "data_quality": {
+    "Duplicate LMS completion records": 40,
+    "Completion dated before assignment": 15,
+    "LMS records with no matching HR employee (orphans)": 12,
+    "Post-assessment score above 100": 6
+  },
+  "training_compliance_pct": 81.5,
+  "overdue_assignments": 2609,
+  "assignments_due": 24845,
+  "lowest_compliance_ship": {
+    "ship": "Isla",
+    "compliance_pct": 72.1
+  },
+  "food_safety_refresh_roi": {
+    "incidents_avoided_per_ship_month": 0.97,
+    "incidents_avoided_6mo": 29.0,
+    "avoided_cost_usd": 167195.0,
+    "learners_completed": 550.0,
+    "training_cost_usd": 35914.0,
+    "roi_pct": 366.0
+  },
+  "rationalization": [
+    {
+      "course_id": "C11",
+      "title": "Guest Service Fundamentals",
+      "recommendation": "Overlaps another course with weaker results: merge or retire"
+    },
+    {
+      "course_id": "C16",
+      "title": "Advanced Bridge Simulation",
+      "recommendation": "Low enrollment: review need or retire"
+    }
+  ],
+  "lms_tickets": {
+    "total": 900,
+    "top_category": [
+      "Login / access",
+      32.4
+    ]
+  },
+  "access_review": {
+    "Terminated employee with enabled access: disable": 253,
+    "Privileged account inactive 90+ days: confirm need": 26,
+    "Shared account: assign to a named person or disable": 2,
+    "No matching HR record: disable": 2
+  },
+  "compensation_cycle": {
+    "employees_in_cycle": 3000,
+    "eligible_employees": 2620,
+    "merit_budget_usd": 2433668.0,
+    "avg_merit_pct_eligible": 2.65,
+    "bonus_pool_usd": 6103494.0,
+    "exceptions": 37,
+    "exceptions_by_type": {
+      "Implemented merit increase does not match the merit matrix": 18,
+      "Bonus calculation error": 12,
+      "Bonus paid to ineligible employee": 7
+    },
+    "overpayment_caught_usd": 12531.0
+  }
+}

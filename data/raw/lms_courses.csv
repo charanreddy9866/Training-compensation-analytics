@@ -1,0 +1,17 @@
+course_id,title,category,mandatory_for,duration_hrs,cost_per_learner_usd,validity_months
+C01,Basic Safety Training (STCW),Safety,ALL,8,120,60
+C02,Crowd Management,Safety,Guest Services|Hotel|Security|Entertainment,4,60,60
+C03,Fire Prevention & Firefighting,Safety,Deck|Engine|Security,16,300,60
+C04,Environmental Compliance (HESS),Environment,ALL,2,25,12
+C05,Waste Management Onboard,Environment,Galley|Hotel|Engine,2,25,24
+C06,Ship Security Awareness,Security,ALL,2,30,60
+C07,Food Safety & Hygiene,Health,Galley|Hotel,4,45,24
+C08,Food Safety Refresh 2025,Health,Galley|Hotel,2,30,12
+C09,Outbreak Prevention,Health,ALL,1,15,12
+C10,Guest Service Excellence,Guest Experience,Guest Services|Hotel|Spa & Retail,6,80,0
+C11,Guest Service Fundamentals,Guest Experience,Guest Services|Hotel|Spa & Retail,6,80,0
+C12,Leadership Onboard,Leadership,LEVEL4+,12,450,0
+C13,Respect & Protect: Workplace Conduct,Compliance,ALL,1,10,12
+C14,Data Privacy Basics,Compliance,ALL,1,10,12
+C15,Medical Emergency Response,Health,Medical|Security,8,200,24
+C16,Advanced Bridge Simulation,Technical,NONE,24,1200,0

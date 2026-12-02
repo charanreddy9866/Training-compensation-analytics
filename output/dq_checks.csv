@@ -1,0 +1,5 @@
+check_name,rows_flagged
+Duplicate LMS completion records,40
+Completion dated before assignment,15
+LMS records with no matching HR employee (orphans),12
+Post-assessment score above 100,6

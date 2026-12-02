@@ -1,0 +1,43 @@
+-- DAX measures for the Power BI model in powerbi/model (star schema).
+-- Relationships: fact_training[employee_id] -> dim_employee, fact_training[course_id] -> dim_course,
+-- fact_training[due_date] -> dim_date[date] (active), fact_incidents[incident_date] -> dim_date[date].
+
+Assignments Due =
+CALCULATE (
+    COUNTROWS ( fact_training ),
+    dim_employee[status] = "Active",
+    fact_training[due_date] <= DATE ( 2025, 12, 31 )
+)
+
+Completed On Time =
+CALCULATE (
+    COUNTROWS ( fact_training ),
+    dim_employee[status] = "Active",
+    fact_training[due_date] <= DATE ( 2025, 12, 31 ),
+    NOT ISBLANK ( fact_training[completion_date] ),
+    FILTER ( fact_training, fact_training[completion_date] <= fact_training[due_date] )
+)
+
+Training Compliance % = DIVIDE ( [Completed On Time], [Assignments Due] )
+
+Overdue Assignments =
+CALCULATE (
+    COUNTROWS ( fact_training ),
+    dim_employee[status] = "Active",
+    ISBLANK ( fact_training[completion_date] ),
+    fact_training[due_date] < DATE ( 2025, 12, 31 )
+)
+
+Avg Score Lift =
+AVERAGEX (
+    FILTER ( fact_training, NOT ISBLANK ( fact_training[post_score] ) ),
+    fact_training[post_score] - fact_training[pre_score]
+)
+
+Avg Satisfaction = AVERAGE ( fact_survey[satisfaction_1to5] )
+
+Health Incidents =
+CALCULATE ( COUNTROWS ( fact_incidents ), fact_incidents[hess_category] = "Health" )
+
+Tickets per 100 Learners =
+DIVIDE ( COUNTROWS ( fact_tickets ), DISTINCTCOUNT ( fact_training[employee_id] ) ) * 100

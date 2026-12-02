@@ -1,0 +1,901 @@
+ticket_id,employee_id,opened_date,category,resolution_hours
+T00000,E102069,2025-02-13,Wrong course assigned,10.1
+T00001,E100625,2025-02-10,Wrong course assigned,1.7
+T00002,E102688,2025-07-20,Login / access,23.2
+T00003,E100427,2025-08-19,Certificate missing,12.8
+T00004,E102958,2025-02-05,Score not recorded,6.2
+T00005,E101786,2025-08-01,Certificate missing,4.3
+T00006,E100388,2025-06-02,Login / access,12.2
+T00007,E102262,2025-01-30,Wrong course assigned,24.1
+T00008,E102292,2025-11-26,Wrong course assigned,10.7
+T00009,E102107,2025-11-05,Login / access,3.0
+T00010,E102845,2025-05-08,Wrong course assigned,23.0
+T00011,E100925,2025-03-04,Course not loading,40.2
+T00012,E101462,2025-09-04,Score not recorded,19.2
+T00013,E102859,2025-05-23,Course not loading,7.5
+T00014,E102870,2025-10-05,Login / access,15.1
+T00015,E101029,2025-12-23,Wrong course assigned,71.2
+T00016,E101118,2025-03-21,Course not loading,21.2
+T00017,E102322,2025-03-07,Login / access,17.6
+T00018,E101937,2025-10-12,Certificate missing,10.3
+T00019,E102757,2025-02-26,Course not loading,10.1
+T00020,E100980,2025-04-17,Certificate missing,4.4
+T00021,E100542,2025-02-23,Login / access,10.6
+T00022,E102164,2025-02-04,Score not recorded,17.1
+T00023,E100389,2025-05-11,Wrong course assigned,24.6
+T00024,E100064,2025-08-27,Certificate missing,20.0
+T00025,E102667,2025-03-18,Course not loading,38.9
+T00026,E101651,2025-12-19,Course not loading,12.6
+T00027,E102123,2025-02-09,Login / access,2.8
+T00028,E101590,2025-06-24,Login / access,22.3
+T00029,E101849,2025-02-08,Wrong course assigned,23.9
+T00030,E101969,2025-05-28,Login / access,9.4
+T00031,E101808,2025-06-07,Certificate missing,10.2
+T00032,E102397,2025-04-06,Login / access,10.3
+T00033,E100507,2025-08-05,Score not recorded,9.4
+T00034,E102123,2025-04-21,Login / access,15.5
+T00035,E102992,2025-05-25,Login / access,12.7
+T00036,E102545,2025-11-04,Login / access,17.3
+T00037,E101462,2025-04-12,Certificate missing,11.9
+T00038,E101187,2025-06-03,Wrong course assigned,6.4
+T00039,E100530,2025-11-29,Certificate missing,3.9
+T00040,E100285,2025-09-28,Login / access,1.9
+T00041,E101134,2025-07-21,Certificate missing,26.2
+T00042,E101887,2025-11-16,Login / access,26.4
+T00043,E100677,2025-09-07,Login / access,19.5
+T00044,E100013,2025-12-27,Login / access,28.1
+T00045,E101873,2025-07-15,Login / access,14.2
+T00046,E101255,2025-05-29,Login / access,18.2
+T00047,E101209,2025-03-26,Course not loading,22.2
+T00048,E101436,2025-03-25,Login / access,19.4
+T00049,E102455,2025-07-17,Login / access,24.8
+T00050,E101583,2025-09-03,Certificate missing,19.6
+T00051,E100450,2025-08-21,Certificate missing,11.7
+T00052,E101757,2025-11-22,Login / access,6.7
+T00053,E100381,2025-12-12,Login / access,27.6
+T00054,E102157,2025-04-21,Login / access,11.0
+T00055,E101129,2025-01-05,Certificate missing,31.8
+T00056,E102899,2025-05-20,Score not recorded,8.5
+T00057,E102855,2025-08-08,Login / access,9.8
+T00058,E100952,2025-12-16,Wrong course assigned,11.0
+T00059,E100407,2025-10-05,Login / access,22.1
+T00060,E101578,2025-04-05,Certificate missing,17.3
+T00061,E102453,2025-08-31,Wrong course assigned,18.9
+T00062,E102996,2025-03-11,Login / access,9.6
+T00063,E101295,2025-06-20,Login / access,6.9
+T00064,E101165,2025-04-07,Course not loading,28.0
+T00065,E102898,2025-09-10,Score not recorded,25.1
+T00066,E100504,2025-04-04,Wrong course assigned,2.2
+T00067,E100544,2025-05-29,Login / access,7.2
+T00068,E100987,2025-09-24,Score not recorded,32.4
+T00069,E100397,2025-06-19,Login / access,16.3
+T00070,E102518,2025-03-17,Wrong course assigned,17.7
+T00071,E100097,2025-05-17,Course not loading,9.9
+T00072,E102926,2025-05-29,Certificate missing,11.3
+T00073,E100912,2025-10-04,Course not loading,2.3
+T00074,E101038,2025-11-15,Login / access,10.8
+T00075,E100263,2025-02-14,Course not loading,7.2
+T00076,E102945,2025-10-05,Certificate missing,18.6
+T00077,E100053,2025-06-14,Login / access,8.6
+T00078,E102277,2025-03-31,Certificate missing,24.8
+T00079,E102182,2025-01-19,Course not loading,1.9
+T00080,E102112,2025-06-03,Login / access,20.0
+T00081,E102822,2025-03-09,Score not recorded,6.4
+T00082,E102366,2025-08-18,Login / access,8.1
+T00083,E101228,2025-03-30,Course not loading,11.1
+T00084,E101410,2025-10-15,Score not recorded,41.4
+T00085,E101151,2025-04-20,Score not recorded,16.5
+T00086,E100367,2025-04-20,Course not loading,13.3
+T00087,E101010,2025-09-19,Login / access,8.0
+T00088,E101096,2025-07-05,Login / access,22.4
+T00089,E102942,2025-09-01,Login / access,7.7
+T00090,E101040,2025-04-06,Login / access,6.2
+T00091,E101149,2025-02-10,Wrong course assigned,5.6
+T00092,E100277,2025-09-07,Certificate missing,18.3
+T00093,E102608,2025-11-24,Login / access,20.8
+T00094,E102503,2025-06-26,Score not recorded,9.3
+T00095,E102545,2025-04-06,Login / access,13.2
+T00096,E102311,2025-05-15,Certificate missing,7.5
+T00097,E100449,2025-01-24,Login / access,19.0
+T00098,E101691,2025-01-12,Course not loading,6.4
+T00099,E100699,2025-10-20,Wrong course assigned,44.2
+T00100,E102623,2025-04-12,Certificate missing,22.5
+T00101,E100511,2025-02-06,Login / access,7.5
+T00102,E102123,2025-12-03,Course not loading,16.3
+T00103,E100970,2025-07-05,Login / access,18.3
+T00104,E100801,2025-05-23,Wrong course assigned,48.7
+T00105,E102924,2025-07-10,Login / access,29.5
+T00106,E100810,2025-10-14,Login / access,8.9
+T00107,E102317,2025-12-18,Certificate missing,77.8
+T00108,E101306,2025-10-02,Wrong course assigned,5.3
+T00109,E102751,2025-01-11,Score not recorded,3.9
+T00110,E100138,2025-03-20,Login / access,16.2
+T00111,E101766,2025-12-31,Score not recorded,13.3
+T00112,E102444,2025-08-14,Wrong course assigned,19.0
+T00113,E100397,2025-03-05,Score not recorded,10.2
+T00114,E102703,2025-06-12,Course not loading,6.1
+T00115,E100988,2025-09-25,Login / access,15.4
+T00116,E101128,2025-05-22,Wrong course assigned,68.8
+T00117,E100524,2025-08-09,Course not loading,21.9
+T00118,E102272,2025-05-22,Login / access,11.1
+T00119,E100194,2025-07-04,Login / access,16.5
+T00120,E100694,2025-06-14,Login / access,38.4
+T00121,E100047,2025-05-28,Score not recorded,17.3
+T00122,E101222,2025-09-06,Score not recorded,4.0
+T00123,E100305,2025-07-16,Score not recorded,0.3
+T00124,E101555,2025-05-24,Login / access,36.6
+T00125,E102627,2025-06-11,Certificate missing,26.3
+T00126,E101461,2025-04-10,Login / access,13.4
+T00127,E101870,2025-08-05,Course not loading,16.3
+T00128,E102683,2025-09-09,Certificate missing,2.0
+T00129,E101053,2025-07-16,Login / access,28.8
+T00130,E100748,2025-02-27,Score not recorded,6.1
+T00131,E101394,2025-10-13,Login / access,17.0
+T00132,E101205,2025-01-08,Course not loading,6.8
+T00133,E101884,2025-08-24,Login / access,15.0
+T00134,E100689,2025-03-15,Course not loading,59.7
+T00135,E101255,2025-06-08,Login / access,45.3
+T00136,E100046,2025-10-13,Wrong course assigned,4.1
+T00137,E101976,2025-10-29,Login / access,9.4
+T00138,E102094,2025-02-14,Login / access,25.4
+T00139,E101841,2025-11-12,Certificate missing,19.4
+T00140,E102939,2025-04-16,Score not recorded,26.7
+T00141,E102817,2025-08-10,Certificate missing,40.0
+T00142,E100882,2025-07-11,Login / access,26.2
+T00143,E102270,2025-05-20,Certificate missing,10.2
+T00144,E100178,2025-07-09,Login / access,4.0
+T00145,E102305,2025-09-28,Login / access,11.9
+T00146,E102331,2025-10-29,Login / access,17.1
+T00147,E100504,2025-12-11,Certificate missing,35.5
+T00148,E101920,2025-04-27,Course not loading,4.4
+T00149,E101954,2025-10-19,Course not loading,25.4
+T00150,E100013,2025-01-22,Course not loading,31.8
+T00151,E101568,2025-06-22,Certificate missing,41.2
+T00152,E100790,2025-04-26,Score not recorded,38.6
+T00153,E102536,2025-11-04,Login / access,10.1
+T00154,E100543,2025-09-22,Course not loading,17.1
+T00155,E100403,2025-12-26,Wrong course assigned,21.0
+T00156,E100037,2025-10-08,Course not loading,12.0
+T00157,E100078,2025-08-26,Course not loading,3.7
+T00158,E100246,2025-09-22,Certificate missing,9.0
+T00159,E102195,2025-09-30,Wrong course assigned,13.6
+T00160,E100085,2025-09-13,Login / access,12.6
+T00161,E102705,2025-07-05,Wrong course assigned,4.1
+T00162,E101604,2025-07-29,Course not loading,33.4
+T00163,E101615,2025-08-06,Certificate missing,19.5
+T00164,E102312,2025-05-16,Certificate missing,6.7
+T00165,E100138,2025-04-22,Login / access,8.9
+T00166,E100425,2025-04-13,Login / access,61.4
+T00167,E102887,2025-04-08,Wrong course assigned,31.3
+T00168,E100809,2025-11-13,Login / access,8.4
+T00169,E101924,2025-02-26,Login / access,0.9
+T00170,E101962,2025-04-17,Course not loading,16.9
+T00171,E100324,2025-07-22,Login / access,4.3
+T00172,E100282,2025-10-28,Login / access,15.5
+T00173,E100095,2025-05-08,Login / access,6.6
+T00174,E102948,2025-10-24,Login / access,41.8
+T00175,E100446,2025-03-13,Course not loading,8.8
+T00176,E102891,2025-11-09,Login / access,28.0
+T00177,E102586,2025-12-18,Score not recorded,11.3
+T00178,E102658,2025-10-17,Course not loading,5.8
+T00179,E100781,2025-04-02,Course not loading,6.5
+T00180,E100227,2025-01-20,Login / access,17.8
+T00181,E102251,2025-11-09,Score not recorded,21.6
+T00182,E100550,2025-08-27,Certificate missing,39.0
+T00183,E100369,2025-06-21,Login / access,38.6
+T00184,E101784,2025-09-26,Score not recorded,31.0
+T00185,E102105,2025-08-03,Wrong course assigned,6.6
+T00186,E100945,2025-11-19,Login / access,16.5
+T00187,E100159,2025-08-04,Login / access,16.2
+T00188,E101089,2025-04-12,Certificate missing,7.3
+T00189,E100005,2025-11-30,Wrong course assigned,4.7
+T00190,E102691,2025-05-31,Login / access,17.5
+T00191,E100538,2025-10-14,Certificate missing,4.6
+T00192,E102159,2025-04-06,Score not recorded,17.4
+T00193,E100825,2025-11-20,Wrong course assigned,10.8
+T00194,E102725,2025-11-11,Score not recorded,27.9
+T00195,E100571,2025-03-21,Login / access,28.3
+T00196,E100248,2025-06-27,Wrong course assigned,17.0
+T00197,E101724,2025-01-29,Course not loading,15.0
+T00198,E101373,2025-04-01,Wrong course assigned,28.5
+T00199,E100321,2025-11-08,Certificate missing,42.8
+T00200,E102571,2025-09-05,Login / access,27.8
+T00201,E102988,2025-06-05,Wrong course assigned,23.6
+T00202,E102581,2025-01-14,Wrong course assigned,38.7
+T00203,E100675,2025-06-19,Login / access,4.5
+T00204,E101507,2025-09-10,Certificate missing,2.1
+T00205,E100072,2025-02-13,Login / access,11.4
+T00206,E101918,2025-12-08,Wrong course assigned,37.5
+T00207,E102324,2025-01-12,Certificate missing,39.2
+T00208,E102226,2025-09-03,Wrong course assigned,14.4
+T00209,E101991,2025-03-05,Score not recorded,34.2
+T00210,E101991,2025-03-24,Login / access,58.9
+T00211,E100358,2025-02-24,Score not recorded,11.2
+T00212,E101107,2025-02-07,Login / access,18.6
+T00213,E101530,2025-02-01,Course not loading,30.2
+T00214,E100196,2025-03-25,Course not loading,24.2
+T00215,E102507,2025-05-18,Login / access,24.3
+T00216,E102104,2025-04-16,Wrong course assigned,39.0
+T00217,E100499,2025-02-06,Wrong course assigned,33.3
+T00218,E100177,2025-05-15,Login / access,6.3
+T00219,E102735,2025-06-09,Course not loading,18.6
+T00220,E102747,2025-03-26,Certificate missing,25.7
+T00221,E101484,2025-03-09,Course not loading,5.0
+T00222,E102453,2025-10-11,Login / access,19.6
+T00223,E102823,2025-11-03,Wrong course assigned,18.0
+T00224,E101706,2025-10-13,Certificate missing,31.3
+T00225,E100378,2025-06-06,Certificate missing,6.8
+T00226,E102467,2025-03-12,Certificate missing,16.7
+T00227,E100308,2025-07-04,Course not loading,36.8
+T00228,E101366,2025-06-19,Course not loading,21.0
+T00229,E100508,2025-02-11,Login / access,22.4
+T00230,E100592,2025-03-14,Course not loading,10.4
+T00231,E100565,2025-09-27,Wrong course assigned,4.1
+T00232,E100208,2025-07-16,Wrong course assigned,10.2
+T00233,E101697,2025-10-29,Login / access,30.0
+T00234,E101163,2025-05-17,Course not loading,4.4
+T00235,E101897,2025-01-08,Login / access,9.9
+T00236,E101619,2025-05-22,Wrong course assigned,13.4
+T00237,E101750,2025-05-23,Score not recorded,27.4
+T00238,E101953,2025-10-07,Certificate missing,5.7
+T00239,E102419,2025-12-08,Login / access,12.9
+T00240,E102058,2025-03-13,Certificate missing,14.4
+T00241,E102896,2025-03-31,Wrong course assigned,17.2
+T00242,E101070,2025-02-10,Course not loading,35.7
+T00243,E102982,2025-06-10,Course not loading,9.1
+T00244,E100589,2025-01-23,Course not loading,10.6
+T00245,E100577,2025-07-07,Login / access,9.5
+T00246,E100279,2025-09-10,Wrong course assigned,11.7
+T00247,E102075,2025-12-30,Login / access,28.0
+T00248,E102875,2025-01-03,Certificate missing,1.5
+T00249,E100308,2025-04-02,Course not loading,1.5
+T00250,E101631,2025-01-30,Score not recorded,20.7
+T00251,E101740,2025-04-04,Wrong course assigned,27.6
+T00252,E101680,2025-08-06,Login / access,15.8
+T00253,E102864,2025-05-25,Score not recorded,28.0
+T00254,E100000,2025-02-27,Score not recorded,27.2
+T00255,E100821,2025-07-27,Course not loading,6.5
+T00256,E100559,2025-10-04,Course not loading,10.9
+T00257,E101470,2025-01-27,Certificate missing,20.5
+T00258,E102486,2025-03-17,Login / access,3.6
+T00259,E100119,2025-03-02,Certificate missing,6.5
+T00260,E101995,2025-12-24,Wrong course assigned,12.6
+T00261,E100660,2025-09-10,Certificate missing,20.4
+T00262,E101718,2025-05-21,Wrong course assigned,5.0
+T00263,E101627,2025-04-06,Course not loading,18.7
+T00264,E101314,2025-07-31,Course not loading,5.7
+T00265,E102680,2025-09-29,Certificate missing,17.4
+T00266,E102276,2025-05-31,Login / access,10.5
+T00267,E102437,2025-08-01,Course not loading,10.9
+T00268,E102506,2025-05-23,Certificate missing,3.8
+T00269,E101229,2025-08-31,Login / access,27.7
+T00270,E101730,2025-04-13,Score not recorded,33.6
+T00271,E102865,2025-11-20,Login / access,37.8
+T00272,E102079,2025-07-23,Login / access,3.7
+T00273,E102342,2025-12-19,Wrong course assigned,45.2
+T00274,E100112,2025-05-13,Certificate missing,12.8
+T00275,E101200,2025-03-04,Wrong course assigned,22.4
+T00276,E102208,2025-06-28,Course not loading,8.0
+T00277,E101885,2025-11-26,Course not loading,33.9
+T00278,E101727,2025-08-16,Login / access,3.8
+T00279,E101647,2025-04-16,Login / access,20.2
+T00280,E101875,2025-01-16,Wrong course assigned,19.7
+T00281,E102118,2025-07-21,Login / access,16.5
+T00282,E102203,2025-07-26,Course not loading,15.4
+T00283,E101785,2025-03-27,Login / access,6.9
+T00284,E100150,2025-04-05,Login / access,19.2
+T00285,E100263,2025-11-04,Login / access,14.4
+T00286,E100610,2025-02-11,Certificate missing,40.0
+T00287,E100188,2025-11-03,Course not loading,32.3
+T00288,E101035,2025-02-26,Course not loading,15.8
+T00289,E102307,2025-09-20,Course not loading,9.5
+T00290,E101540,2025-04-02,Wrong course assigned,2.8
+T00291,E102941,2025-01-06,Score not recorded,19.6
+T00292,E102491,2025-08-21,Certificate missing,51.8
+T00293,E102042,2025-01-27,Login / access,15.6
+T00294,E102777,2025-10-01,Wrong course assigned,14.0
+T00295,E101274,2025-03-12,Login / access,17.0
+T00296,E100380,2025-03-01,Certificate missing,13.8
+T00297,E100284,2025-09-15,Login / access,11.2
+T00298,E100080,2025-10-19,Score not recorded,28.5
+T00299,E101440,2025-08-16,Certificate missing,25.1
+T00300,E100171,2025-01-07,Login / access,32.7
+T00301,E100848,2025-03-12,Login / access,17.4
+T00302,E100339,2025-04-17,Certificate missing,32.0
+T00303,E102060,2025-05-15,Course not loading,14.6
+T00304,E102791,2025-04-23,Certificate missing,21.4
+T00305,E100199,2025-04-14,Course not loading,4.5
+T00306,E100478,2025-09-22,Login / access,29.6
+T00307,E100912,2025-01-14,Wrong course assigned,13.5
+T00308,E101242,2025-06-26,Wrong course assigned,1.5
+T00309,E100319,2025-07-30,Login / access,27.8
+T00310,E101859,2025-03-24,Login / access,39.9
+T00311,E102507,2025-01-19,Score not recorded,6.7
+T00312,E102707,2025-09-14,Score not recorded,19.4
+T00313,E101156,2025-05-22,Course not loading,47.4
+T00314,E101178,2025-05-19,Course not loading,38.6
+T00315,E100851,2025-09-15,Score not recorded,12.9
+T00316,E100677,2025-01-01,Certificate missing,32.8
+T00317,E100592,2025-07-19,Login / access,40.5
+T00318,E101968,2025-01-02,Login / access,20.9
+T00319,E101722,2025-07-21,Wrong course assigned,19.4
+T00320,E101661,2025-02-07,Login / access,17.6
+T00321,E102463,2025-12-23,Login / access,27.7
+T00322,E101999,2025-02-17,Login / access,5.0
+T00323,E100908,2025-11-13,Certificate missing,16.2
+T00324,E102254,2025-12-07,Login / access,8.1
+T00325,E100644,2025-09-10,Login / access,18.2
+T00326,E102762,2025-08-18,Login / access,34.2
+T00327,E100799,2025-04-03,Wrong course assigned,10.9
+T00328,E102042,2025-02-01,Wrong course assigned,27.8
+T00329,E100921,2025-11-16,Certificate missing,24.0
+T00330,E100147,2025-12-07,Course not loading,10.4
+T00331,E101370,2025-02-28,Course not loading,11.3
+T00332,E100318,2025-01-29,Login / access,18.7
+T00333,E100413,2025-03-05,Course not loading,5.4
+T00334,E100392,2025-02-04,Course not loading,24.5
+T00335,E102806,2025-10-06,Wrong course assigned,21.6
+T00336,E100020,2025-09-04,Login / access,20.3
+T00337,E102123,2025-06-27,Login / access,12.0
+T00338,E101308,2025-12-12,Wrong course assigned,3.2
+T00339,E101710,2025-07-26,Login / access,30.1
+T00340,E101104,2025-07-04,Certificate missing,19.5
+T00341,E100360,2025-05-16,Login / access,0.8
+T00342,E101699,2025-12-24,Login / access,24.8
+T00343,E101383,2025-03-17,Login / access,21.1
+T00344,E101961,2025-10-07,Course not loading,9.9
+T00345,E102504,2025-04-19,Wrong course assigned,5.6
+T00346,E102376,2025-12-25,Score not recorded,40.0
+T00347,E102354,2025-10-26,Login / access,24.2
+T00348,E100024,2025-02-01,Course not loading,13.5
+T00349,E100720,2025-12-14,Certificate missing,0.5
+T00350,E100453,2025-10-29,Course not loading,16.5
+T00351,E101414,2025-03-28,Login / access,5.5
+T00352,E101626,2025-02-25,Score not recorded,13.2
+T00353,E100762,2025-06-20,Wrong course assigned,52.2
+T00354,E100668,2025-11-16,Course not loading,15.7
+T00355,E101878,2025-12-15,Wrong course assigned,9.1
+T00356,E100075,2025-07-29,Login / access,2.6
+T00357,E100064,2025-02-05,Course not loading,5.0
+T00358,E100431,2025-02-10,Score not recorded,31.4
+T00359,E102382,2025-09-28,Score not recorded,5.4
+T00360,E102984,2025-08-03,Course not loading,23.8
+T00361,E101053,2025-01-04,Login / access,45.6
+T00362,E100585,2025-12-22,Course not loading,12.6
+T00363,E101122,2025-11-12,Course not loading,24.8
+T00364,E100075,2025-02-05,Login / access,14.6
+T00365,E100660,2025-10-20,Course not loading,7.6
+T00366,E101279,2025-01-09,Wrong course assigned,22.5
+T00367,E102946,2025-10-02,Certificate missing,9.4
+T00368,E100911,2025-07-26,Login / access,5.7
+T00369,E102553,2025-08-12,Course not loading,21.9
+T00370,E102098,2025-07-08,Certificate missing,15.5
+T00371,E100928,2025-12-19,Course not loading,6.5
+T00372,E102428,2025-09-03,Course not loading,12.1
+T00373,E101962,2025-10-07,Login / access,9.7
+T00374,E100712,2025-08-05,Wrong course assigned,7.2
+T00375,E100015,2025-05-02,Login / access,21.9
+T00376,E101213,2025-04-19,Login / access,17.0
+T00377,E101206,2025-07-18,Login / access,7.8
+T00378,E102365,2025-02-12,Course not loading,13.6
+T00379,E102071,2025-06-09,Certificate missing,39.1
+T00380,E100073,2025-12-06,Score not recorded,6.2
+T00381,E100546,2025-10-27,Login / access,13.1
+T00382,E102204,2025-01-04,Certificate missing,11.4
+T00383,E101163,2025-09-16,Course not loading,6.0
+T00384,E102469,2025-09-18,Score not recorded,42.5
+T00385,E102314,2025-09-30,Login / access,9.9
+T00386,E100661,2025-03-04,Login / access,18.4
+T00387,E101132,2025-03-29,Score not recorded,5.8
+T00388,E102389,2025-02-22,Wrong course assigned,32.7
+T00389,E100060,2025-09-23,Login / access,8.7
+T00390,E101643,2025-05-15,Certificate missing,19.1
+T00391,E100609,2025-11-13,Wrong course assigned,15.8
+T00392,E100838,2025-04-28,Login / access,65.4
+T00393,E101414,2025-07-19,Login / access,24.2
+T00394,E100415,2025-10-30,Certificate missing,5.2
+T00395,E101739,2025-07-23,Course not loading,8.4
+T00396,E101973,2025-04-15,Wrong course assigned,34.7
+T00397,E102614,2025-01-16,Certificate missing,2.7
+T00398,E102275,2025-08-01,Score not recorded,3.1
+T00399,E100579,2025-09-07,Certificate missing,43.4
+T00400,E101394,2025-03-17,Login / access,16.5
+T00401,E102947,2025-07-18,Score not recorded,16.1
+T00402,E101463,2025-03-16,Wrong course assigned,13.9
+T00403,E101174,2025-02-01,Certificate missing,7.9
+T00404,E101299,2025-09-21,Wrong course assigned,47.8
+T00405,E100496,2025-05-23,Score not recorded,19.8
+T00406,E101262,2025-07-12,Certificate missing,2.7
+T00407,E101864,2025-03-16,Course not loading,7.2
+T00408,E100240,2025-04-19,Login / access,12.0
+T00409,E101531,2025-12-24,Login / access,10.8
+T00410,E101875,2025-03-02,Wrong course assigned,13.2
+T00411,E100418,2025-01-15,Certificate missing,6.6
+T00412,E102477,2025-02-11,Login / access,6.8
+T00413,E102019,2025-01-12,Certificate missing,1.5
+T00414,E101575,2025-12-11,Certificate missing,22.8
+T00415,E100003,2025-03-16,Wrong course assigned,20.1
+T00416,E101694,2025-02-04,Login / access,16.3
+T00417,E102787,2025-01-24,Login / access,49.7
+T00418,E102907,2025-09-01,Certificate missing,10.0
+T00419,E102760,2025-11-26,Score not recorded,5.0
+T00420,E102780,2025-12-10,Certificate missing,14.8
+T00421,E102363,2025-07-23,Certificate missing,14.4
+T00422,E100249,2025-02-25,Course not loading,36.7
+T00423,E101680,2025-10-05,Course not loading,13.8
+T00424,E102734,2025-10-30,Score not recorded,11.8
+T00425,E102245,2025-02-01,Course not loading,10.9
+T00426,E101487,2025-03-08,Login / access,31.4
+T00427,E101161,2025-05-06,Course not loading,14.7
+T00428,E102447,2025-04-24,Certificate missing,10.1
+T00429,E101004,2025-10-11,Login / access,6.4
+T00430,E101888,2025-09-20,Course not loading,14.4
+T00431,E102156,2025-05-22,Wrong course assigned,36.3
+T00432,E101812,2025-06-27,Course not loading,23.6
+T00433,E102449,2025-12-20,Wrong course assigned,4.3
+T00434,E100143,2025-12-03,Wrong course assigned,16.5
+T00435,E100637,2025-11-30,Certificate missing,7.7
+T00436,E100251,2025-10-22,Certificate missing,34.0
+T00437,E100479,2025-05-16,Score not recorded,10.4
+T00438,E102489,2025-01-30,Login / access,6.1
+T00439,E100181,2025-09-12,Login / access,18.0
+T00440,E101234,2025-05-07,Certificate missing,1.3
+T00441,E100071,2025-06-09,Course not loading,14.1
+T00442,E101441,2025-11-26,Login / access,17.8
+T00443,E101719,2025-06-09,Login / access,12.8
+T00444,E100260,2025-05-15,Course not loading,13.3
+T00445,E101582,2025-09-13,Login / access,22.6
+T00446,E102338,2025-03-15,Course not loading,28.3
+T00447,E102399,2025-11-03,Certificate missing,5.6
+T00448,E101184,2025-12-24,Wrong course assigned,21.0
+T00449,E100900,2025-03-18,Certificate missing,10.8
+T00450,E102682,2025-09-04,Course not loading,7.0
+T00451,E101215,2025-08-05,Score not recorded,41.8
+T00452,E101407,2025-11-15,Login / access,10.6
+T00453,E100850,2025-06-30,Score not recorded,1.0
+T00454,E100982,2025-02-23,Score not recorded,15.0
+T00455,E102191,2025-10-01,Course not loading,17.0
+T00456,E100711,2025-07-11,Login / access,5.4
+T00457,E101401,2025-06-13,Course not loading,4.7
+T00458,E101171,2025-02-23,Login / access,16.3
+T00459,E101592,2025-01-15,Login / access,7.2
+T00460,E101526,2025-05-23,Login / access,13.7
+T00461,E100319,2025-11-27,Login / access,42.8
+T00462,E100772,2025-01-02,Wrong course assigned,19.7
+T00463,E101972,2025-10-18,Certificate missing,9.7
+T00464,E102481,2025-11-23,Login / access,28.9
+T00465,E100933,2025-10-01,Course not loading,4.3
+T00466,E101153,2025-09-16,Course not loading,9.7
+T00467,E100966,2025-02-26,Score not recorded,17.9
+T00468,E102234,2025-08-19,Login / access,22.1
+T00469,E100472,2025-08-11,Login / access,16.9
+T00470,E101952,2025-11-01,Login / access,10.0
+T00471,E100738,2025-07-12,Wrong course assigned,5.1
+T00472,E100070,2025-12-25,Course not loading,13.3
+T00473,E100131,2025-08-15,Login / access,25.8
+T00474,E101814,2025-06-22,Certificate missing,31.1
+T00475,E101803,2025-08-22,Login / access,39.6
+T00476,E102680,2025-02-23,Certificate missing,10.9
+T00477,E102465,2025-11-07,Certificate missing,4.7
+T00478,E102882,2025-07-07,Course not loading,18.0
+T00479,E100953,2025-10-12,Login / access,7.8
+T00480,E102439,2025-08-26,Certificate missing,13.4
+T00481,E100114,2025-11-07,Course not loading,20.0
+T00482,E101980,2025-12-04,Login / access,22.8
+T00483,E101405,2025-12-21,Login / access,36.2
+T00484,E100314,2025-12-31,Login / access,13.4
+T00485,E101646,2025-10-25,Course not loading,31.1
+T00486,E101061,2025-11-20,Wrong course assigned,6.4
+T00487,E101936,2025-06-29,Wrong course assigned,6.0
+T00488,E101782,2025-02-12,Login / access,50.1
+T00489,E100929,2025-07-17,Certificate missing,11.7
+T00490,E100579,2025-06-10,Login / access,7.2
+T00491,E100397,2025-10-20,Course not loading,9.1
+T00492,E101051,2025-03-16,Certificate missing,19.9
+T00493,E101062,2025-03-27,Wrong course assigned,9.0
+T00494,E100477,2025-06-27,Certificate missing,18.8
+T00495,E102766,2025-05-29,Wrong course assigned,3.7
+T00496,E102812,2025-08-20,Wrong course assigned,18.7
+T00497,E101263,2025-12-18,Course not loading,7.2
+T00498,E102225,2025-11-02,Login / access,10.1
+T00499,E102900,2025-12-08,Certificate missing,17.2
+T00500,E100602,2025-03-18,Certificate missing,23.4
+T00501,E102109,2025-08-22,Score not recorded,7.8
+T00502,E101023,2025-07-24,Login / access,42.4
+T00503,E101324,2025-04-21,Certificate missing,24.8
+T00504,E102483,2025-03-09,Login / access,36.2
+T00505,E101377,2025-05-18,Login / access,8.9
+T00506,E102224,2025-12-19,Score not recorded,10.6
+T00507,E101713,2025-10-15,Login / access,3.6
+T00508,E101230,2025-07-04,Course not loading,12.6
+T00509,E101766,2025-03-18,Score not recorded,15.4
+T00510,E101842,2025-01-29,Score not recorded,16.9
+T00511,E102355,2025-10-17,Course not loading,7.8
+T00512,E102669,2025-12-28,Certificate missing,2.0
+T00513,E100084,2025-02-16,Wrong course assigned,14.9
+T00514,E100612,2025-12-07,Course not loading,6.1
+T00515,E100732,2025-01-14,Certificate missing,43.4
+T00516,E102124,2025-12-25,Score not recorded,1.1
+T00517,E101923,2025-12-23,Certificate missing,9.4
+T00518,E101993,2025-03-26,Wrong course assigned,0.7
+T00519,E100030,2025-08-10,Certificate missing,32.8
+T00520,E100125,2025-02-15,Score not recorded,3.5
+T00521,E102750,2025-03-02,Certificate missing,11.1
+T00522,E101164,2025-03-21,Wrong course assigned,22.5
+T00523,E100877,2025-06-19,Course not loading,26.3
+T00524,E101338,2025-03-07,Certificate missing,11.3
+T00525,E102504,2025-09-25,Certificate missing,6.6
+T00526,E102802,2025-06-13,Certificate missing,7.8
+T00527,E101376,2025-12-07,Login / access,16.9
+T00528,E101691,2025-01-21,Score not recorded,10.0
+T00529,E100046,2025-03-28,Login / access,11.3
+T00530,E102950,2025-07-09,Login / access,4.8
+T00531,E100142,2025-12-15,Wrong course assigned,2.5
+T00532,E100199,2025-01-23,Certificate missing,34.4
+T00533,E100855,2025-12-25,Login / access,31.1
+T00534,E101609,2025-12-03,Login / access,2.4
+T00535,E101427,2025-10-25,Login / access,12.9
+T00536,E102718,2025-11-11,Login / access,15.1
+T00537,E100473,2025-07-16,Certificate missing,14.5
+T00538,E102282,2025-02-17,Certificate missing,9.5
+T00539,E102432,2025-06-03,Course not loading,3.9
+T00540,E100066,2025-08-01,Login / access,3.2
+T00541,E101620,2025-08-16,Login / access,15.7
+T00542,E102353,2025-06-30,Certificate missing,16.7
+T00543,E101596,2025-07-01,Certificate missing,19.3
+T00544,E102337,2025-09-21,Login / access,19.0
+T00545,E102855,2025-06-16,Wrong course assigned,12.5
+T00546,E100638,2025-10-27,Login / access,47.6
+T00547,E100799,2025-05-26,Certificate missing,26.0
+T00548,E100961,2025-03-11,Wrong course assigned,21.0
+T00549,E102740,2025-11-27,Course not loading,35.5
+T00550,E101622,2025-05-05,Wrong course assigned,12.8
+T00551,E101495,2025-06-14,Course not loading,17.2
+T00552,E102212,2025-01-20,Certificate missing,17.1
+T00553,E101541,2025-10-06,Course not loading,13.1
+T00554,E102905,2025-06-19,Login / access,4.1
+T00555,E102587,2025-04-14,Wrong course assigned,22.8
+T00556,E100605,2025-03-21,Course not loading,7.3
+T00557,E100123,2025-06-30,Course not loading,17.1
+T00558,E100958,2025-04-11,Login / access,31.1
+T00559,E102302,2025-10-03,Wrong course assigned,2.7
+T00560,E100416,2025-07-12,Login / access,7.9
+T00561,E101150,2025-09-10,Login / access,25.5
+T00562,E100495,2025-02-04,Login / access,19.1
+T00563,E102469,2025-09-11,Login / access,3.8
+T00564,E100706,2025-05-05,Certificate missing,2.2
+T00565,E101352,2025-02-09,Login / access,14.9
+T00566,E101020,2025-10-12,Score not recorded,10.0
+T00567,E100584,2025-11-01,Login / access,18.6
+T00568,E100577,2025-08-29,Login / access,17.5
+T00569,E102009,2025-06-21,Certificate missing,30.4
+T00570,E100488,2025-11-10,Login / access,23.1
+T00571,E101962,2025-04-20,Login / access,29.6
+T00572,E102507,2025-09-19,Course not loading,15.6
+T00573,E101897,2025-08-18,Wrong course assigned,16.7
+T00574,E101934,2025-01-09,Course not loading,15.8
+T00575,E101360,2025-01-06,Wrong course assigned,5.3
+T00576,E100857,2025-01-31,Wrong course assigned,6.1
+T00577,E100076,2025-06-10,Wrong course assigned,20.3
+T00578,E101690,2025-06-12,Course not loading,35.2
+T00579,E102350,2025-01-08,Wrong course assigned,14.8
+T00580,E101407,2025-05-31,Login / access,17.8
+T00581,E102365,2025-07-07,Wrong course assigned,10.5
+T00582,E102274,2025-01-07,Score not recorded,7.9
+T00583,E101278,2025-09-18,Wrong course assigned,0.4
+T00584,E102845,2025-12-23,Login / access,17.1
+T00585,E102449,2025-06-18,Wrong course assigned,20.5
+T00586,E101357,2025-06-15,Score not recorded,3.4
+T00587,E101806,2025-08-16,Course not loading,2.8
+T00588,E101289,2025-11-18,Login / access,17.8
+T00589,E100429,2025-07-12,Login / access,28.9
+T00590,E102830,2025-09-11,Course not loading,37.1
+T00591,E102936,2025-04-08,Wrong course assigned,12.6
+T00592,E102035,2025-01-17,Login / access,17.9
+T00593,E101393,2025-08-11,Login / access,7.4
+T00594,E102271,2025-03-25,Login / access,29.0
+T00595,E101398,2025-06-13,Score not recorded,24.2
+T00596,E102775,2025-03-03,Login / access,21.6
+T00597,E100350,2025-07-13,Certificate missing,21.9
+T00598,E101735,2025-10-10,Wrong course assigned,12.7
+T00599,E101710,2025-10-14,Score not recorded,32.5
+T00600,E102153,2025-05-30,Login / access,6.4
+T00601,E102416,2025-12-06,Wrong course assigned,7.8
+T00602,E101717,2025-08-12,Course not loading,6.8
+T00603,E100591,2025-10-29,Login / access,14.0
+T00604,E101303,2025-06-07,Certificate missing,14.5
+T00605,E101017,2025-07-16,Wrong course assigned,12.7
+T00606,E102342,2025-05-08,Wrong course assigned,2.9
+T00607,E101950,2025-05-03,Course not loading,4.9
+T00608,E100222,2025-06-05,Course not loading,19.2
+T00609,E100758,2025-07-27,Login / access,33.1
+T00610,E102449,2025-12-30,Certificate missing,12.3
+T00611,E101471,2025-12-08,Certificate missing,19.8
+T00612,E101345,2025-11-01,Wrong course assigned,22.5
+T00613,E102700,2025-01-30,Login / access,15.4
+T00614,E101615,2025-12-08,Score not recorded,6.2
+T00615,E102288,2025-03-10,Certificate missing,20.0
+T00616,E100172,2025-05-20,Wrong course assigned,8.9
+T00617,E102447,2025-08-08,Login / access,13.8
+T00618,E101151,2025-10-15,Login / access,3.3
+T00619,E101772,2025-11-05,Course not loading,25.2
+T00620,E101777,2025-05-27,Login / access,24.7
+T00621,E101937,2025-06-25,Course not loading,15.3
+T00622,E100492,2025-02-17,Score not recorded,11.9
+T00623,E101010,2025-09-05,Course not loading,22.5
+T00624,E100339,2025-04-27,Wrong course assigned,38.1
+T00625,E102490,2025-04-22,Login / access,9.0
+T00626,E100340,2025-03-31,Wrong course assigned,4.6
+T00627,E102403,2025-09-27,Login / access,41.8
+T00628,E100525,2025-10-20,Certificate missing,10.6
+T00629,E100577,2025-10-29,Course not loading,4.1
+T00630,E102166,2025-06-18,Login / access,21.0
+T00631,E102981,2025-04-11,Score not recorded,50.1
+T00632,E102225,2025-06-05,Login / access,14.3
+T00633,E102257,2025-02-21,Score not recorded,8.0
+T00634,E102775,2025-09-25,Login / access,10.0
+T00635,E101776,2025-03-09,Login / access,5.8
+T00636,E102219,2025-09-25,Score not recorded,25.4
+T00637,E102807,2025-06-22,Certificate missing,9.8
+T00638,E100065,2025-01-16,Course not loading,13.1
+T00639,E100724,2025-01-21,Login / access,6.1
+T00640,E100894,2025-04-18,Login / access,19.8
+T00641,E102446,2025-04-15,Score not recorded,59.0
+T00642,E101078,2025-12-15,Certificate missing,9.7
+T00643,E101959,2025-12-24,Login / access,5.4
+T00644,E100288,2025-09-23,Login / access,24.8
+T00645,E102474,2025-01-18,Course not loading,23.5
+T00646,E102194,2025-07-13,Course not loading,7.9
+T00647,E101819,2025-08-19,Login / access,14.3
+T00648,E101200,2025-01-17,Certificate missing,42.1
+T00649,E100390,2025-11-06,Certificate missing,14.8
+T00650,E102910,2025-08-04,Course not loading,12.4
+T00651,E100008,2025-02-15,Certificate missing,11.7
+T00652,E101432,2025-11-04,Login / access,0.7
+T00653,E101761,2025-02-04,Certificate missing,3.6
+T00654,E101755,2025-08-01,Login / access,8.2
+T00655,E101808,2025-09-02,Score not recorded,4.9
+T00656,E101514,2025-12-17,Score not recorded,9.4
+T00657,E102283,2025-01-29,Login / access,29.2
+T00658,E100523,2025-02-20,Course not loading,31.2
+T00659,E101864,2025-05-13,Login / access,44.0
+T00660,E100077,2025-01-28,Course not loading,4.6
+T00661,E101702,2025-10-18,Certificate missing,39.5
+T00662,E101383,2025-11-25,Wrong course assigned,11.1
+T00663,E102106,2025-10-11,Wrong course assigned,17.6
+T00664,E100912,2025-01-02,Wrong course assigned,9.1
+T00665,E100836,2025-12-30,Course not loading,12.8
+T00666,E100554,2025-10-31,Wrong course assigned,15.0
+T00667,E102579,2025-11-03,Login / access,9.1
+T00668,E102805,2025-10-24,Score not recorded,7.8
+T00669,E101063,2025-09-08,Course not loading,3.6
+T00670,E100365,2025-01-31,Wrong course assigned,15.8
+T00671,E101927,2025-04-20,Login / access,44.1
+T00672,E100965,2025-11-02,Wrong course assigned,23.3
+T00673,E100877,2025-09-17,Certificate missing,10.2
+T00674,E102862,2025-11-13,Wrong course assigned,10.0
+T00675,E101971,2025-04-20,Certificate missing,13.2
+T00676,E100360,2025-03-15,Certificate missing,33.8
+T00677,E102636,2025-05-03,Login / access,86.4
+T00678,E102576,2025-04-14,Wrong course assigned,31.3
+T00679,E102989,2025-05-11,Certificate missing,20.3
+T00680,E101176,2025-06-06,Wrong course assigned,4.2
+T00681,E101822,2025-08-30,Wrong course assigned,1.7
+T00682,E101832,2025-09-08,Certificate missing,8.9
+T00683,E101282,2025-04-18,Certificate missing,33.8
+T00684,E100324,2025-11-15,Score not recorded,9.5
+T00685,E101164,2025-12-27,Wrong course assigned,23.5
+T00686,E102304,2025-08-25,Course not loading,9.1
+T00687,E102226,2025-12-09,Login / access,5.5
+T00688,E101171,2025-04-15,Course not loading,30.6
+T00689,E100748,2025-09-02,Wrong course assigned,27.0
+T00690,E100757,2025-11-07,Course not loading,17.5
+T00691,E101266,2025-10-28,Wrong course assigned,13.8
+T00692,E100764,2025-12-03,Login / access,2.0
+T00693,E100097,2025-05-26,Wrong course assigned,17.4
+T00694,E101078,2025-04-13,Course not loading,3.9
+T00695,E102451,2025-09-06,Certificate missing,61.7
+T00696,E101210,2025-04-04,Certificate missing,20.7
+T00697,E101122,2025-02-25,Login / access,49.7
+T00698,E102025,2025-11-13,Certificate missing,26.1
+T00699,E101193,2025-11-05,Certificate missing,12.7
+T00700,E102791,2025-02-04,Course not loading,24.9
+T00701,E101656,2025-07-16,Certificate missing,20.0
+T00702,E101048,2025-03-27,Login / access,2.9
+T00703,E102668,2025-08-20,Wrong course assigned,13.0
+T00704,E102612,2025-11-26,Course not loading,11.3
+T00705,E100036,2025-12-16,Course not loading,11.4
+T00706,E101551,2025-03-13,Wrong course assigned,6.3
+T00707,E100923,2025-04-03,Course not loading,35.0
+T00708,E101997,2025-06-29,Course not loading,26.6
+T00709,E101932,2025-05-12,Wrong course assigned,22.6
+T00710,E102923,2025-07-10,Certificate missing,12.4
+T00711,E102990,2025-03-30,Certificate missing,2.3
+T00712,E101711,2025-11-01,Login / access,7.5
+T00713,E100271,2025-09-11,Login / access,20.1
+T00714,E100356,2025-11-28,Course not loading,48.0
+T00715,E101980,2025-11-18,Certificate missing,3.9
+T00716,E100810,2025-08-14,Login / access,27.2
+T00717,E102904,2025-05-05,Wrong course assigned,28.2
+T00718,E101536,2025-07-04,Course not loading,3.5
+T00719,E100747,2025-08-17,Score not recorded,13.2
+T00720,E101171,2025-05-29,Course not loading,6.2
+T00721,E100353,2025-11-26,Course not loading,17.8
+T00722,E100628,2025-10-31,Certificate missing,22.3
+T00723,E102524,2025-05-10,Certificate missing,18.6
+T00724,E100558,2025-08-14,Wrong course assigned,4.3
+T00725,E100012,2025-09-06,Certificate missing,13.8
+T00726,E100164,2025-01-15,Login / access,20.7
+T00727,E100055,2025-07-23,Wrong course assigned,12.9
+T00728,E101163,2025-02-13,Wrong course assigned,4.5
+T00729,E100860,2025-05-10,Course not loading,40.9
+T00730,E100645,2025-08-11,Course not loading,15.1
+T00731,E102910,2025-12-22,Course not loading,47.7
+T00732,E102234,2025-03-14,Wrong course assigned,6.4
+T00733,E102342,2025-04-25,Score not recorded,21.7
+T00734,E100694,2025-04-25,Course not loading,23.4
+T00735,E100504,2025-06-13,Login / access,49.3
+T00736,E102823,2025-04-09,Course not loading,15.9
+T00737,E102126,2025-11-01,Wrong course assigned,4.9
+T00738,E102373,2025-12-26,Course not loading,16.8
+T00739,E100465,2025-12-06,Login / access,6.7
+T00740,E100126,2025-04-26,Certificate missing,26.7
+T00741,E102928,2025-10-04,Login / access,21.0
+T00742,E100025,2025-06-27,Login / access,11.9
+T00743,E102712,2025-05-04,Certificate missing,32.6
+T00744,E100797,2025-01-02,Certificate missing,8.5
+T00745,E100714,2025-06-18,Score not recorded,20.0
+T00746,E100951,2025-06-16,Login / access,10.8
+T00747,E102528,2025-05-05,Certificate missing,9.8
+T00748,E102318,2025-07-11,Login / access,10.5
+T00749,E101413,2025-08-06,Login / access,7.7
+T00750,E100838,2025-09-27,Course not loading,8.5
+T00751,E102887,2025-06-23,Login / access,3.1
+T00752,E101100,2025-09-19,Course not loading,15.7
+T00753,E100551,2025-04-07,Login / access,7.6
+T00754,E100208,2025-12-11,Course not loading,13.3
+T00755,E101623,2025-01-20,Wrong course assigned,16.4
+T00756,E101851,2025-08-16,Course not loading,7.1
+T00757,E101068,2025-04-15,Wrong course assigned,19.7
+T00758,E100278,2025-07-14,Score not recorded,9.1
+T00759,E101341,2025-09-10,Score not recorded,31.8
+T00760,E101317,2025-02-11,Certificate missing,2.3
+T00761,E100316,2025-06-21,Login / access,3.4
+T00762,E101571,2025-02-09,Course not loading,19.4
+T00763,E101505,2025-03-22,Course not loading,20.8
+T00764,E101260,2025-07-14,Login / access,14.3
+T00765,E102567,2025-03-22,Login / access,55.6
+T00766,E101987,2025-02-19,Score not recorded,18.1
+T00767,E102867,2025-12-14,Certificate missing,13.3
+T00768,E100293,2025-04-29,Wrong course assigned,7.4
+T00769,E101040,2025-05-26,Course not loading,38.7
+T00770,E102269,2025-08-19,Certificate missing,9.2
+T00771,E101932,2025-04-03,Login / access,3.6
+T00772,E102697,2025-10-14,Course not loading,16.3
+T00773,E102382,2025-01-21,Certificate missing,25.3
+T00774,E101404,2025-09-23,Login / access,23.7
+T00775,E102464,2025-03-17,Wrong course assigned,13.6
+T00776,E101927,2025-05-12,Login / access,18.3
+T00777,E100210,2025-02-02,Login / access,9.0
+T00778,E101475,2025-12-30,Certificate missing,8.4
+T00779,E101312,2025-05-23,Wrong course assigned,4.2
+T00780,E101424,2025-02-08,Course not loading,7.2
+T00781,E100844,2025-08-09,Certificate missing,4.2
+T00782,E102904,2025-05-18,Login / access,30.8
+T00783,E101271,2025-02-22,Course not loading,30.9
+T00784,E102958,2025-01-29,Certificate missing,40.5
+T00785,E102142,2025-02-16,Course not loading,8.4
+T00786,E102876,2025-12-08,Login / access,3.0
+T00787,E102728,2025-05-30,Login / access,15.4
+T00788,E100466,2025-09-02,Wrong course assigned,21.8
+T00789,E102603,2025-01-22,Course not loading,37.0
+T00790,E100963,2025-11-15,Login / access,25.6
+T00791,E100306,2025-02-06,Course not loading,19.3
+T00792,E101179,2025-10-07,Login / access,95.3
+T00793,E101000,2025-07-22,Course not loading,30.3
+T00794,E100689,2025-03-28,Login / access,9.4
+T00795,E102793,2025-09-06,Login / access,3.3
+T00796,E101159,2025-02-17,Course not loading,13.9
+T00797,E102281,2025-02-11,Login / access,1.2
+T00798,E100132,2025-05-04,Login / access,9.9
+T00799,E102150,2025-11-03,Score not recorded,15.2
+T00800,E100715,2025-04-28,Course not loading,6.3
+T00801,E100391,2025-03-12,Course not loading,39.3
+T00802,E100663,2025-03-21,Login / access,25.1
+T00803,E101402,2025-09-26,Wrong course assigned,17.4
+T00804,E101137,2025-10-31,Score not recorded,20.3
+T00805,E102341,2025-12-04,Login / access,14.9
+T00806,E101163,2025-06-09,Course not loading,16.7
+T00807,E102117,2025-09-19,Login / access,19.3
+T00808,E102122,2025-07-25,Wrong course assigned,23.7
+T00809,E102913,2025-02-07,Wrong course assigned,13.8
+T00810,E101958,2025-03-21,Login / access,21.9
+T00811,E102558,2025-09-05,Wrong course assigned,3.1
+T00812,E101470,2025-07-02,Login / access,10.2
+T00813,E101117,2025-01-03,Certificate missing,4.4
+T00814,E102160,2025-12-16,Login / access,14.7
+T00815,E100804,2025-04-10,Score not recorded,36.3
+T00816,E102987,2025-06-19,Login / access,19.1
+T00817,E101693,2025-08-15,Course not loading,3.5
+T00818,E102479,2025-06-12,Certificate missing,25.1
+T00819,E101207,2025-09-27,Wrong course assigned,10.0
+T00820,E100270,2025-11-14,Score not recorded,3.9
+T00821,E100387,2025-07-27,Certificate missing,14.9
+T00822,E102905,2025-06-29,Course not loading,15.4
+T00823,E100656,2025-08-18,Score not recorded,37.3
+T00824,E100270,2025-11-02,Certificate missing,26.2
+T00825,E101659,2025-09-25,Score not recorded,14.7
+T00826,E101935,2025-09-11,Certificate missing,40.0
+T00827,E101540,2025-12-08,Score not recorded,26.8
+T00828,E100190,2025-05-31,Wrong course assigned,10.6
+T00829,E100593,2025-08-26,Score not recorded,20.9
+T00830,E102510,2025-06-20,Login / access,3.6
+T00831,E102775,2025-08-31,Score not recorded,25.5
+T00832,E101007,2025-08-15,Course not loading,46.9
+T00833,E102042,2025-01-05,Course not loading,7.1
+T00834,E101464,2025-06-01,Certificate missing,7.0
+T00835,E100691,2025-03-28,Score not recorded,30.6
+T00836,E101945,2025-11-19,Course not loading,9.4
+T00837,E100094,2025-09-02,Certificate missing,17.7
+T00838,E102348,2025-04-05,Certificate missing,20.5
+T00839,E102970,2025-03-11,Login / access,21.7
+T00840,E100029,2025-10-07,Course not loading,6.2
+T00841,E101252,2025-07-05,Certificate missing,12.7
+T00842,E102111,2025-06-09,Login / access,31.3
+T00843,E101243,2025-08-28,Course not loading,42.1
+T00844,E100160,2025-04-20,Certificate missing,7.1
+T00845,E102260,2025-09-26,Login / access,37.6
+T00846,E101639,2025-05-29,Wrong course assigned,13.8
+T00847,E102570,2025-08-02,Login / access,2.3
+T00848,E102493,2025-10-15,Wrong course assigned,31.8
+T00849,E102039,2025-12-26,Course not loading,9.4
+T00850,E100984,2025-02-13,Score not recorded,5.9
+T00851,E102742,2025-06-22,Wrong course assigned,27.3
+T00852,E101742,2025-05-23,Course not loading,4.7
+T00853,E101599,2025-10-29,Course not loading,44.6
+T00854,E102341,2025-05-05,Wrong course assigned,30.5
+T00855,E102049,2025-09-10,Login / access,17.6
+T00856,E100834,2025-07-11,Login / access,17.2
+T00857,E102232,2025-05-22,Login / access,48.9
+T00858,E100812,2025-08-15,Login / access,41.8
+T00859,E100740,2025-06-30,Course not loading,49.5
+T00860,E101621,2025-05-22,Course not loading,7.1
+T00861,E102737,2025-12-24,Certificate missing,2.8
+T00862,E102362,2025-10-21,Login / access,23.2
+T00863,E101086,2025-03-13,Wrong course assigned,11.0
+T00864,E101515,2025-07-05,Certificate missing,37.3
+T00865,E102662,2025-10-29,Certificate missing,6.3
+T00866,E100443,2025-09-12,Wrong course assigned,7.9
+T00867,E102749,2025-03-25,Certificate missing,15.4
+T00868,E100731,2025-09-01,Course not loading,33.8
+T00869,E102373,2025-06-23,Course not loading,32.8
+T00870,E100020,2025-08-03,Course not loading,3.7
+T00871,E101000,2025-11-04,Certificate missing,8.7
+T00872,E102605,2025-06-06,Certificate missing,20.2
+T00873,E100927,2025-01-25,Wrong course assigned,20.5
+T00874,E102405,2025-08-02,Wrong course assigned,6.6
+T00875,E101458,2025-06-22,Wrong course assigned,12.1
+T00876,E102976,2025-03-22,Certificate missing,6.6
+T00877,E101229,2025-10-06,Wrong course assigned,5.8
+T00878,E102958,2025-08-17,Course not loading,21.5
+T00879,E100965,2025-12-08,Score not recorded,25.1
+T00880,E101153,2025-11-03,Login / access,1.0
+T00881,E100761,2025-05-16,Course not loading,21.0
+T00882,E100044,2025-06-12,Course not loading,5.1
+T00883,E101408,2025-10-10,Wrong course assigned,20.8
+T00884,E101369,2025-10-30,Course not loading,13.8
+T00885,E101319,2025-10-08,Login / access,27.2
+T00886,E100097,2025-01-21,Certificate missing,24.6
+T00887,E101509,2025-03-15,Login / access,1.2
+T00888,E102964,2025-07-02,Certificate missing,15.0
+T00889,E101459,2025-03-28,Wrong course assigned,16.5
+T00890,E101594,2025-02-07,Course not loading,7.4
+T00891,E102319,2025-09-15,Score not recorded,11.6
+T00892,E101385,2025-01-11,Score not recorded,27.2
+T00893,E100898,2025-10-31,Login / access,20.1
+T00894,E101830,2025-09-08,Login / access,2.0
+T00895,E102519,2025-04-28,Score not recorded,8.6
+T00896,E102879,2025-10-17,Wrong course assigned,19.3
+T00897,E101179,2025-11-05,Wrong course assigned,20.5
+T00898,E102951,2025-10-22,Login / access,18.3
+T00899,E102955,2025-06-04,Login / access,27.1

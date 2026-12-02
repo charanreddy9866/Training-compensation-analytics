@@ -1,0 +1,11 @@
+Annual Compensation Statement - E100001
+
+Ship: Horizon | Department: Hotel | Rank level: 2
+Performance rating: 4
+
+Merit increase: 4.5%
+Base salary: $26,840.00 -> $28,047.80
+Annual bonus: $1,352.74
+
+Your merit increase comes from the merit matrix (rating and position in range). Your bonus is
+base salary x target % for your rank x individual factor x company factor, prorated for months worked.

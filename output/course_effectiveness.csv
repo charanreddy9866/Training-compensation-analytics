@@ -1,0 +1,17 @@
+course_id,title,category,mandatory_for,duration_hrs,cost_per_learner_usd,completions,completion_pct,avg_pre,avg_post,avg_lift,survey_responses,avg_satisfaction,avg_relevance
+C01,Basic Safety Training (STCW),Safety,ALL,8,120,2664,88.8,57.2,78.0,20.9,942,4.25,4.06
+C02,Crowd Management,Safety,Guest Services|Hotel|Security|Entertainment,4,60,1344,87.6,57.5,78.4,20.8,460,4.22,4.03
+C03,Fire Prevention & Firefighting,Safety,Deck|Engine|Security,16,300,795,90.1,57.3,78.2,20.9,277,4.28,4.06
+C04,Environmental Compliance (HESS),Environment,ALL,2,25,2663,88.8,57.1,74.6,17.5,934,4.25,4.16
+C05,Waste Management Onboard,Environment,Galley|Hotel|Engine,2,25,1514,91.0,57.3,74.7,17.4,545,4.19,4.08
+C06,Ship Security Awareness,Security,ALL,2,30,2684,89.5,57.6,71.7,14.2,943,4.23,4.07
+C07,Food Safety & Hygiene,Health,Galley|Hotel,4,45,1152,90.1,58.5,82.3,23.8,376,4.27,3.99
+C08,Food Safety Refresh 2025,Health,Galley|Hotel,2,30,550,90.6,56.9,80.4,23.5,207,4.25,4.1
+C09,Outbreak Prevention,Health,ALL,1,15,2695,89.8,57.4,81.2,23.7,965,4.25,3.99
+C10,Guest Service Excellence,Guest Experience,Guest Services|Hotel|Spa & Retail,6,80,1110,89.7,57.7,68.8,11.1,368,4.24,4.04
+C11,Guest Service Fundamentals,Guest Experience,Guest Services|Hotel|Spa & Retail,6,80,797,64.4,57.3,60.1,2.8,277,3.08,2.95
+C12,Leadership Onboard,Leadership,LEVEL4+,12,450,349,89.5,57.6,68.8,11.2,121,4.34,4.09
+C13,Respect & Protect: Workplace Conduct,Compliance,ALL,1,10,2676,89.2,57.5,68.9,11.4,913,4.24,4.04
+C14,Data Privacy Basics,Compliance,ALL,1,10,2669,89.0,57.2,68.7,11.5,929,4.25,4.08
+C15,Medical Emergency Response,Health,Medical|Security,8,200,279,91.5,57.8,81.1,23.3,99,4.26,3.98
+C16,Advanced Bridge Simulation,Technical,NONE,24,1200,4,100.0,54.3,59.3,5.0,1,5.0,3.0

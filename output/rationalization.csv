@@ -1,0 +1,17 @@
+course_id,title,completions,completion_pct,avg_lift,avg_satisfaction,recommendation
+C01,Basic Safety Training (STCW),2664,88.8,20.9,4.25,Keep
+C02,Crowd Management,1344,87.6,20.8,4.22,Keep
+C03,Fire Prevention & Firefighting,795,90.1,20.9,4.28,Keep
+C04,Environmental Compliance (HESS),2663,88.8,17.5,4.25,Keep
+C05,Waste Management Onboard,1514,91.0,17.4,4.19,Keep
+C06,Ship Security Awareness,2684,89.5,14.2,4.23,Keep
+C07,Food Safety & Hygiene,1152,90.1,23.8,4.27,Keep
+C08,Food Safety Refresh 2025,550,90.6,23.5,4.25,Keep
+C09,Outbreak Prevention,2695,89.8,23.7,4.25,Keep
+C10,Guest Service Excellence,1110,89.7,11.1,4.24,Keep
+C11,Guest Service Fundamentals,797,64.4,2.8,3.08,Overlaps another course with weaker results: merge or retire
+C12,Leadership Onboard,349,89.5,11.2,4.34,Keep
+C13,Respect & Protect: Workplace Conduct,2676,89.2,11.4,4.24,Keep
+C14,Data Privacy Basics,2669,89.0,11.5,4.25,Keep
+C15,Medical Emergency Response,279,91.5,23.3,4.26,Keep
+C16,Advanced Bridge Simulation,4,100.0,5.0,5.0,Low enrollment: review need or retire

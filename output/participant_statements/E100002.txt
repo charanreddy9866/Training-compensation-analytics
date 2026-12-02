@@ -1,0 +1,11 @@
+Annual Compensation Statement - E100002
+
+Ship: Fiesta | Department: Security | Rank level: 1
+Performance rating: 3
+
+Merit increase: 3.0%
+Base salary: $21,160.00 -> $21,794.80
+Annual bonus: $666.54
+
+Your merit increase comes from the merit matrix (rating and position in range). Your bonus is
+base salary x target % for your rank x individual factor x company factor, prorated for months worked.

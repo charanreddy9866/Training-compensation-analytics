@@ -1,0 +1,38 @@
+employee_id,ship,department,finding,merit_pct_implemented,expected_merit_pct,bonus_paid_usd,expected_bonus_usd
+E100164,Glory,Galley,Implemented merit increase does not match the merit matrix,0.02,0.01,605.01,605.01
+E100200,Jubilee,Entertainment,Implemented merit increase does not match the merit matrix,0.025,0.015,3104.64,3104.64
+E100261,Breeze,Entertainment,Bonus calculation error,0.04,0.04,4991.68,4537.89
+E100383,Isla,Galley,Bonus calculation error,0.025,0.025,2004.71,1822.46
+E100489,Horizon,Galley,Implemented merit increase does not match the merit matrix,0.035,0.025,1842.62,1842.62
+E100601,Horizon,Guest Services,Implemented merit increase does not match the merit matrix,0.04,0.03,645.75,645.75
+E100701,Dawn,Hotel,Bonus calculation error,0.06,0.06,1076.92,979.02
+E100729,Isla,Galley,Bonus calculation error,0.025,0.025,4074.84,3704.4
+E100755,Isla,Hotel,Bonus calculation error,0.03,0.03,697.16,633.78
+E100869,Horizon,Engine,Bonus calculation error,0.0,0.0,822.59,747.81
+E100903,Horizon,Galley,Implemented merit increase does not match the merit matrix,0.055,0.045,1422.79,1422.79
+E100920,Ember,Deck,Implemented merit increase does not match the merit matrix,0.025,0.015,816.48,816.48
+E101131,Jubilee,Galley,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E101368,Horizon,Engine,Bonus calculation error,0.03,0.03,733.19,666.54
+E101567,Jubilee,Deck,Bonus calculation error,0.015,0.015,970.54,882.31
+E101636,Isla,Hotel,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E101706,Glory,Deck,Bonus calculation error,0.025,0.025,805.27,732.06
+E101850,Breeze,Hotel,Implemented merit increase does not match the merit matrix,0.035,0.025,1029.29,1029.29
+E101938,Dawn,Hotel,Implemented merit increase does not match the merit matrix,0.035,0.025,1365.42,1365.42
+E101991,Dawn,Guest Services,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E102124,Isla,Hotel,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E102139,Aurora,Entertainment,Bonus calculation error,0.025,0.025,3106.72,2824.29
+E102163,Celeste,Hotel,Bonus calculation error,0.025,0.025,1902.7,1729.73
+E102208,Ember,Engine,Implemented merit increase does not match the merit matrix,0.055,0.045,856.55,856.55
+E102255,Ember,Galley,Implemented merit increase does not match the merit matrix,0.025,0.015,7208.25,7208.25
+E102264,Celeste,Galley,Implemented merit increase does not match the merit matrix,0.035,0.025,620.55,620.55
+E102346,Horizon,Security,Implemented merit increase does not match the merit matrix,0.045000000000000005,0.035,3312.79,3312.79
+E102362,Isla,Galley,Implemented merit increase does not match the merit matrix,0.02,0.01,342.72,342.72
+E102407,Glory,Hotel,Implemented merit increase does not match the merit matrix,0.035,0.025,324.32,324.32
+E102465,Isla,Guest Services,Implemented merit increase does not match the merit matrix,0.01,0.0,0.0,0.0
+E102536,Breeze,Entertainment,Bonus calculation error,0.025,0.025,1153.01,1048.19
+E102539,Jubilee,Galley,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E102576,Ember,Guest Services,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E102797,Aurora,Hotel,Implemented merit increase does not match the merit matrix,0.01,0.0,0.0,0.0
+E102837,Ember,Hotel,Implemented merit increase does not match the merit matrix,0.05,0.04,2281.86,2281.86
+E102883,Isla,Hotel,Bonus paid to ineligible employee,0.0,0.0,1500.0,0.0
+E102996,Fiesta,Guest Services,Implemented merit increase does not match the merit matrix,0.04,0.03,1228.92,1228.92

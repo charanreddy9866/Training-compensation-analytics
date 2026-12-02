@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L&amp;D and Compensation Analytics</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#5b6675;--line:#e3e7ec;--accent:#1f5f99;--warn:#b5532a;--good:#2e7d4f}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b2129;--ink:#e7ebf0;--muted:#9aa5b3;--line:#2b333d;--accent:#6aa7e0;--warn:#e08a5f;--good:#6cc596}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px} h1{font-size:24px;margin:0 0 4px} h2{font-size:16px;margin:0 0 12px}
+.sub{color:var(--muted);margin:0 0 20px} .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.kpis{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px} .kpi .v{font-size:24px;font-weight:700} .kpi .l{color:var(--muted);font-size:13px}
+.bar{display:grid;grid-template-columns:110px 1fr 56px;gap:8px;align-items:center;margin:5px 0;font-size:13px}
+.track{background:var(--line);border-radius:4px;height:12px;display:block} .fill{display:block;height:12px;border-radius:4px}
+.val{text-align:right;font-variant-numeric:tabular-nums} table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)} th{color:var(--muted);font-weight:600}
+.note{color:var(--muted);font-size:12px;margin-top:8px}
+</style></head><body><main>
+<h1>Learning &amp; Development and Compensation Analytics</h1>
+<p class="sub">Synthetic fleet of 10 ships and 3,000 crew, plan year 2025. Every number is produced by <code>python run.py</code>.</p>
+<div class="kpis">
+<div class="kpi"><div class="v">81.5%</div><div class="l">Training compliance (on-time, active crew)</div></div>
+<div class="kpi"><div class="v">2,609</div><div class="l">Overdue training assignments</div></div>
+<div class="kpi"><div class="v">366%</div><div class="l">ROI, Food Safety Refresh</div></div>
+<div class="kpi"><div class="v">37</div><div class="l">Compensation exceptions caught</div></div>
+<div class="kpi"><div class="v">$12,531</div><div class="l">Bonus overpayment prevented</div></div>
+<div class="kpi"><div class="v">283</div><div class="l">LMS access findings</div></div>
+</div>
+<div class="grid">
+<div class="card"><h2>Training compliance by ship</h2><div class="bar"><span class="lbl">Fiesta</span><span class="track"><span class="fill" style="width:83.6%;background:var(--accent)"></span></span><span class="val">83.6%</span></div>
+<div class="bar"><span class="lbl">Aurora</span><span class="track"><span class="fill" style="width:83.4%;background:var(--accent)"></span></span><span class="val">83.4%</span></div>
+<div class="bar"><span class="lbl">Jubilee</span><span class="track"><span class="fill" style="width:83.4%;background:var(--accent)"></span></span><span class="val">83.4%</span></div>
+<div class="bar"><span class="lbl">Breeze</span><span class="track"><span class="fill" style="width:83.3%;background:var(--accent)"></span></span><span class="val">83.3%</span></div>
+<div class="bar"><span class="lbl">Horizon</span><span class="track"><span class="fill" style="width:83.1%;background:var(--accent)"></span></span><span class="val">83.1%</span></div>
+<div class="bar"><span class="lbl">Celeste</span><span class="track"><span class="fill" style="width:83.1%;background:var(--accent)"></span></span><span class="val">83.1%</span></div>
+<div class="bar"><span class="lbl">Ember</span><span class="track"><span class="fill" style="width:83.0%;background:var(--accent)"></span></span><span class="val">83.0%</span></div>
+<div class="bar"><span class="lbl">Glory</span><span class="track"><span class="fill" style="width:82.9%;background:var(--accent)"></span></span><span class="val">82.9%</span></div>
+<div class="bar"><span class="lbl">Dawn</span><span class="track"><span class="fill" style="width:74.9%;background:var(--accent)"></span></span><span class="val">74.9%</span></div>
+<div class="bar"><span class="lbl">Isla</span><span class="track"><span class="fill" style="width:72.1%;background:var(--accent)"></span></span><span class="val">72.1%</span></div></div>
+<div class="card"><h2>Training compliance by department</h2><div class="bar"><span class="lbl">Engine</span><span class="track"><span class="fill" style="width:83.7%;background:var(--accent)"></span></span><span class="val">83.7%</span></div>
+<div class="bar"><span class="lbl">Security</span><span class="track"><span class="fill" style="width:83.5%;background:var(--accent)"></span></span><span class="val">83.5%</span></div>
+<div class="bar"><span class="lbl">Deck</span><span class="track"><span class="fill" style="width:83.2%;background:var(--accent)"></span></span><span class="val">83.2%</span></div>
+<div class="bar"><span class="lbl">Galley</span><span class="track"><span class="fill" style="width:82.7%;background:var(--accent)"></span></span><span class="val">82.7%</span></div>
+<div class="bar"><span class="lbl">Medical</span><span class="track"><span class="fill" style="width:81.2%;background:var(--accent)"></span></span><span class="val">81.2%</span></div>
+<div class="bar"><span class="lbl">Hotel</span><span class="track"><span class="fill" style="width:81.0%;background:var(--accent)"></span></span><span class="val">81.0%</span></div>
+<div class="bar"><span class="lbl">Spa &amp; Retail</span><span class="track"><span class="fill" style="width:80.2%;background:var(--accent)"></span></span><span class="val">80.2%</span></div>
+<div class="bar"><span class="lbl">Guest Services</span><span class="track"><span class="fill" style="width:79.8%;background:var(--accent)"></span></span><span class="val">79.8%</span></div>
+<div class="bar"><span class="lbl">Entertainment</span><span class="track"><span class="fill" style="width:77.0%;background:var(--accent)"></span></span><span class="val">77.0%</span></div></div>
+<div class="card"><h2>Course effectiveness (Kirkpatrick L1 and L2)</h2><table><tr><th>Course</th><th>Completion</th><th>Score lift</th><th>Satisfaction</th></tr><tr><td>Food Safety &amp; Hygiene</td><td>90.1%</td><td>+23.8</td><td>4.27</td></tr><tr><td>Outbreak Prevention</td><td>89.8%</td><td>+23.7</td><td>4.25</td></tr><tr><td>Food Safety Refresh 2025</td><td>90.6%</td><td>+23.5</td><td>4.25</td></tr><tr><td>Medical Emergency Response</td><td>91.5%</td><td>+23.3</td><td>4.26</td></tr><tr><td>Basic Safety Training (STCW)</td><td>88.8%</td><td>+20.9</td><td>4.25</td></tr><tr><td>Fire Prevention &amp; Firefighting</td><td>90.1%</td><td>+20.9</td><td>4.28</td></tr><tr><td>Crowd Management</td><td>87.6%</td><td>+20.8</td><td>4.22</td></tr><tr><td>Environmental Compliance (HESS)</td><td>88.8%</td><td>+17.5</td><td>4.25</td></tr><tr><td>Waste Management Onboard</td><td>91.0%</td><td>+17.4</td><td>4.19</td></tr><tr><td>Ship Security Awareness</td><td>89.5%</td><td>+14.2</td><td>4.23</td></tr><tr><td>Data Privacy Basics</td><td>89.0%</td><td>+11.5</td><td>4.25</td></tr><tr><td>Respect &amp; Protect: Workplace Conduct</td><td>89.2%</td><td>+11.4</td><td>4.24</td></tr><tr><td>Leadership Onboard</td><td>89.5%</td><td>+11.2</td><td>4.34</td></tr><tr><td>Guest Service Excellence</td><td>89.7%</td><td>+11.1</td><td>4.24</td></tr><tr><td>Advanced Bridge Simulation</td><td>100.0%</td><td>+5.0</td><td>5.0</td></tr><tr><td>Guest Service Fundamentals</td><td>64.4%</td><td>+2.8</td><td>3.08</td></tr></table></div>
+<div class="card"><h2>Training ROI: Food Safety Refresh</h2><table><tr><th>Group</th><th>Period</th><th>Health incidents / ship / month</th></tr><tr><td>Trained ships</td><td>Before</td><td>5.87</td></tr><tr><td>Trained ships</td><td>After</td><td>5.0</td></tr><tr><td>Comparison ships</td><td>Before</td><td>5.9</td></tr><tr><td>Comparison ships</td><td>After</td><td>6.0</td></tr></table>
+<p class="note">Difference-in-differences vs. ships not yet trained: 29 incidents avoided in 6 months, $167,195 avoided cost vs. $35,914 training cost (delivery + paid time).</p></div>
+<div class="card"><h2>Training rationalization</h2><table><tr><th>Course</th><th>Recommendation</th></tr><tr><td>Guest Service Fundamentals</td><td>Overlaps another course with weaker results: merge or retire</td></tr><tr><td>Advanced Bridge Simulation</td><td>Low enrollment: review need or retire</td></tr></table></div>
+<div class="card"><h2>LMS support tickets</h2><div class="bar"><span class="lbl">Login / access</span><span class="track"><span class="fill" style="width:100.0%;background:var(--warn)"></span></span><span class="val">292</span></div>
+<div class="bar"><span class="lbl">Course not loading</span><span class="track"><span class="fill" style="width:64.0%;background:var(--warn)"></span></span><span class="val">187</span></div>
+<div class="bar"><span class="lbl">Certificate missing</span><span class="track"><span class="fill" style="width:58.2%;background:var(--warn)"></span></span><span class="val">170</span></div>
+<div class="bar"><span class="lbl">Wrong course assigned</span><span class="track"><span class="fill" style="width:52.7%;background:var(--warn)"></span></span><span class="val">154</span></div>
+<div class="bar"><span class="lbl">Score not recorded</span><span class="track"><span class="fill" style="width:33.2%;background:var(--warn)"></span></span><span class="val">97</span></div></div>
+<div class="card"><h2>System access review</h2><table><tr><th>Finding</th><th>Accounts</th></tr><tr><td>Terminated employee with enabled access: disable</td><td>253</td></tr><tr><td>Privileged account inactive 90+ days: confirm need</td><td>26</td></tr><tr><td>Shared account: assign to a named person or disable</td><td>2</td></tr><tr><td>No matching HR record: disable</td><td>2</td></tr></table></div>
+<div class="card"><h2>Compensation cycle validation</h2><table><tr><th>Exception</th><th>Employees</th></tr><tr><td>Implemented merit increase does not match the merit matrix</td><td>18</td></tr><tr><td>Bonus calculation error</td><td>12</td></tr><tr><td>Bonus paid to ineligible employee</td><td>7</td></tr></table>
+<p class="note">2,620 eligible of 3,000; merit budget $2,433,668; bonus pool $6,103,494.</p></div>
+<div class="card"><h2>Data quality checks</h2><table><tr><th>Check</th><th>Rows</th></tr><tr><td>Duplicate LMS completion records</td><td>40</td></tr><tr><td>Completion dated before assignment</td><td>15</td></tr><tr><td>LMS records with no matching HR employee (orphans)</td><td>12</td></tr><tr><td>Post-assessment score above 100</td><td>6</td></tr></table>
+<p class="note">Reconciliation: 27,190 raw - 52 removed = 27,138 clean records.</p></div>
+</div></main></body></html>
